@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    background-color: #fbf8f3;
+  }
+
+  h1, h2, .font-jogja {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+.ornamen-garis {
+  background: repeating-linear-gradient(
+    90deg,
+    #215731 0px,
+    #215731 12px,
+    #d4a035 12px,
+    #d4a035 16px,
+    transparent 16px,
+    transparent 20px
+  );
+  height: 3px;
+}
